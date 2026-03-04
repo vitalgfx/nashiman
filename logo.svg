@@ -1,0 +1,26 @@
+<svg width="300" height="200" viewBox="0 0 300 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- House Structure forming the letters N A S H I M A N -->
+  <!-- The Roof (forming the 'A') -->
+  <path d="M50 120 L150 40 L250 120" fill="none" stroke="#4FC3F7" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Outer Walls -->
+  <path d="M65 120 V170 H235 V120" fill="none" stroke="#4FC3F7" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- The 'A' crossbar -->
+  <path d="M125 90 H175" fill="none" stroke="#FFAB91" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- NASHIMAN Integrated Branding -->
+  <text x="50%" y="195" text-anchor="middle" font-family="'Montserrat', sans-serif" font-weight="900" font-size="28" fill="#37474F" letter-spacing="4">NASHIMAN</text>
+  
+  <!-- Urdu Nastaleeq text (Small accent) -->
+  <text x="210" y="70" font-family="'Jameel Noori Nastaleeq', serif" font-size="22" fill="#FFD54F">نشیمن</text>
+  
+  <!-- Sunshine Symbol -->
+  <circle cx="260" cy="40" r="15" fill="#FFD54F" />
+  <g stroke="#FFD54F" stroke-width="3">
+    <line x1="260" y1="15" x2="260" y2="25" />
+    <line x1="260" y1="55" x2="260" y2="65" />
+    <line x1="235" y1="40" x2="245" y2="40" />
+    <line x1="275" y1="40" x2="285" y2="40" />
+  </g>
+</svg>

@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NASHIMAN - A Haven for Every Child</title>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Nunito+Sans:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header / Nav -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <img src="logo.svg" alt="NASHIMAN Logo" class="nav-logo">
+                <span class="brand-name">NASHIMAN</span>
+            </div>
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#who-we-are">Who We Are</a></li>
+                    <li><a href="#ways-to-give">Ways to Give</a></li>
+                    <li><a href="#our-stories">Our Stories</a></li>
+                    <li><a href="#events">Events</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#donate" class="btn btn-primary">Donate Now</a>
+            </div>
+            <button class="mobile-menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Welcome to <span class="accent-text">NASHIMAN</span>: A Haven for Every Child.
+                </h1>
+                <h2 class="hero-urdu-title urdu-text">نشیمن میں خوش آمدید: ہر بچے کے لیے ایک پناہ گاہ</h2>
+                <p class="hero-description">NASHIMAN provides a safe, nurturing environment for marginalized children,
+                    offering them hope, education, and a chance to thrive.</p>
+                <div class="hero-ctas">
+                    <a href="#who-we-are" class="btn btn-secondary">Learn More</a>
+                    <a href="#report" class="btn btn-accent border-btn">Report an Issue</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Counters -->
+    <section class="impact-section">
+        <div class="container">
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-value counter" data-target="150">0</div>
+                    <div class="impact-label">Children Sheltered</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-value counter" data-target="25000">0</div>
+                    <div class="impact-label">Meals Served</div>
+                </div>
+                <div class="impact-card">
+                    <div class="impact-value counter" data-target="450">0</div>
+                    <div class="impact-label">Successful Interventions</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Stories (Carousel) -->
+    <section id="our-stories" class="stories-section bg-neutral">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Success Stories</h2>
+                <div class="underline"></div>
+            </div>
+            <div id="stories-carousel" class="carousel">
+                <div class="carousel-inner">
+                    <!-- Story 1 -->
+                    <div class="carousel-item active">
+                        <div class="story-card">
+                            <div class="story-img">
+                                <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                                    alt="Ali's Story">
+                            </div>
+                            <div class="story-content">
+                                <h4>Ali's Journey to School</h4>
+                                <p>Once living on the streets, Ali is now the top of his class thanks to NASHIMAN's
+                                    educational support...</p>
+                                <a href="#" class="read-more">Read Full Story</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Who We Are -->
+    <section id="who-we-are" class="about-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Who We Are</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3>Our Mission & Vision</h3>
+                    <p>At NASHIMAN, our mission is to empower vulnerable children by providing comprehensive support
+                        through education, healthcare, and a secure environment. Our vision is a society where every
+                        child has the opportunity to dream and achieve their potential without fear or neglect.</p>
+                    <h3>Our Story</h3>
+                    <p>Founded in Burewala, NASHIMAN began as a small response to the growing number of children living
+                        in precarious conditions. Our founders, driven by compassion and a commitment to child welfare,
+                        established this haven to provide a bridge from despair to hope.</p>
+
+                    <div class="approach-grid">
+                        <div class="approach-item">
+                            <i class="fas fa-heart"></i>
+                            <h4>Education</h4>
+                            <p>Providing formal and informal schooling opportunities.</p>
+                        </div>
+                        <div class="approach-item">
+                            <i class="fas fa-stethoscope"></i>
+                            <h4>Healthcare</h4>
+                            <p>Regular check-ups and medical support for every child.</p>
+                        </div>
+                        <div class="approach-item">
+                            <i class="fas fa-brain"></i>
+                            <h4>Psychology</h4>
+                            <p>Professional counseling and emotional development.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-img">
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="About NASHIMAN" class="img-fluid rounded shadow">
+                    <div class="team-carousel mt-4">
+                        <h4>Our Team</h4>
+                        <div class="team-grid">
+                            <div class="team-member">
+                                <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                    alt="Sarah Khan" class="team-avatar">
+                                <h5>Sarah Khan</h5>
+                                <p>Founder & Director</p>
+                            </div>
+                            <div class="team-member">
+                                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
+                                    alt="Ahmed Ali" class="team-avatar">
+                                <h5>Ahmed Ali</h5>
+                                <p>Head of Education</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ways to Give -->
+    <section id="ways-to-give" class="give-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Ways to Give</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="give-tabs">
+                <button class="tab-btn active" data-target="donate-form">Donate Now</button>
+                <button class="tab-btn" data-target="volunteer-form">Volunteer</button>
+                <button class="tab-btn" data-target="sponsor-child">Sponsor a Child</button>
+            </div>
+
+            <div id="donate-form" class="give-content active">
+                <div class="donation-grid">
+                    <div class="donation-options">
+                        <h3>Secure Donation Form</h3>
+                        <div class="amount-buttons">
+                            <button class="amount-btn" data-amount="25">$25 - Week of Meals</button>
+                            <button class="amount-btn active" data-amount="50">$50 - School Supplies</button>
+                            <button class="amount-btn" data-amount="100">$100 - Full Monthly Care</button>
+                            <input type="number" placeholder="Enter Custom Amount" class="custom-amount">
+                        </div>
+                        <div class="donation-frequency">
+                            <label><input type="radio" name="freq" checked> One-time</label>
+                            <label><input type="radio" name="freq"> Monthly</label>
+                        </div>
+                        <button class="btn btn-primary w-100">Proceed to Secure Payment</button>
+                    </div>
+                    <div class="in-kind-donations">
+                        <h3>In-Kind Donations</h3>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Clean kids' clothing</li>
+                            <li><i class="fas fa-check"></i> Educational books & stationeries</li>
+                            <li><i class="fas fa-check"></i> Safe and educational toys</li>
+                            <li><i class="fas fa-check"></i> Non-perishable food items</li>
+                        </ul>
+                        <p class="mt-3">Drop off points located in Burewala. Contact us for pickup.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="volunteer-form" class="give-content">
+                <div class="volunteer-form-wrapper">
+                    <h3>Join Our Mission</h3>
+                    <form class="vol-form">
+                        <div class="form-row">
+                            <input type="text" placeholder="Full Name" required>
+                            <input type="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-row">
+                            <input type="text" placeholder="Phone Number" required>
+                            <select>
+                                <option disabled selected>Skill Interest</option>
+                                <option>Teaching</option>
+                                <option>Medical Support</option>
+                                <option>Administration</option>
+                                <option>Events & Outreach</option>
+                            </select>
+                        </div>
+                        <textarea placeholder="Why do you want to volunteer for NASHIMAN?"></textarea>
+                        <button type="submit" class="btn btn-secondary">Submit Application</button>
+                    </form>
+                </div>
+            </div>
+
+            <div id="sponsor-child" class="give-content">
+                <div class="sponsor-grid">
+                    <div class="sponsor-info">
+                        <h3>Invest in a Child's Future</h3>
+                        <p>Our sponsorship program allows you to form a personal connection with a child in our care.
+                            Your contribution covers their specific needs for education, clothing, and health.</p>
+                        <a href="#" class="btn btn-accent">Learn More About Sponsorship</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events -->
+    <section id="events" class="events-section bg-neutral">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Upcoming Events</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-date">MAR 15</div>
+                    <div class="event-info">
+                        <h4>Community Health Fair</h4>
+                        <p>Providing free checkups for children and families in Burewala.</p>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">APR 02</div>
+                    <div class="event-info">
+                        <h4>Annual Charity Dinner</h4>
+                        <p>A night of hope and fundraising for shelter expansion.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Report Section (Urgent) -->
+    <section id="report" class="report-section">
+        <div class="container">
+            <div class="report-card">
+                <h3>Urgent: Report an Issue</h3>
+                <p>NASHIMAN provides a safe and anonymous platform to report child endangerment.</p>
+                <button id="report-btn" class="btn btn-danger pulsate">Report Child Endangerment</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <img src="logo.svg" alt="NASHIMAN Logo" class="footer-logo">
+                <p>NASHIMAN, Burewala, Punjab, Pakistan.</p>
+                <p>Email: info@nashiman.org</p>
+                <p>WhatsApp: <a href="https://wa.me/923334743638">+92-333-4743638</a></p>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="https://facebook.com/NashimanPK" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://instagram.com/NashimanPK" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com/NashimanPK" target="_blank"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-map">
+                <h4>Find Us</h4>
+                <div class="map-placeholder">
+                    <!-- Embedded Map iframe could go here -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13702.404888849488!2d72.6841!3d30.158!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3922d4f24c303f99%3A0x6336159c633a92b2!2sBurewala%2C%20Vehari%2C%20Punjab!5e0!3m2!1sen!2spk!4v1709540000000"
+                        width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NASHIMAN. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Star Cursor Trail -->
+    <div id="star-cursor"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
